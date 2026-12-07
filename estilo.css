@@ -1,0 +1,113 @@
+
+/* Configuración general */
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color:#b45309;
+    font-family:"cherry bomb one";
+}
+
+h2 {
+    text-align: center;
+    color:#eb1919;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+    
+th, td {
+    border:1px solid #cbd5e1;
+    padding:10px;
+    text-align:left;
+}
+
+th {
+    background: #eb1919;
+    color: white;
+}
+
+td {
+    color:#24598a;
+}
+
+tbody tr:hover {
+    background: #9ee220;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    margin: 20px auto;
+    background: white;
+}
+
+
+
+body {
+    font-family:"cursive";
+    margin: 0;
+    background: #fcfcfc;
+    color: #e98007c5;
+}
+
+/* Menú y barra de herramientas */
+nav,
+.herramientas {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px;
+    background: #9ee220;
+}
+
+/* Formulario */
+#producto {
+    display: grid;
+    gap: 10px;
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: rgba(245, 238, 238, 0.938);
+}
+
+/* Campos y botones */
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 8px;
+    border: 1px solid #64748b;
+    border-radius: 5px;
+}
+
+/* Botones */
+button {
+    cursor: pointer;
+    background: #24598a;
+    color: white;
+}
+
+button:hover {
+    background: #173d60;
+}
+
+/* Indicador de enfoque */
+:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+/* Cuadro de diálogo */
+dialog {
+    border: 0;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+dialog::backdrop {
+    background: rgb(0 0 0 / 45%);
+}

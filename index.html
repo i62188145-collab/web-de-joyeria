@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gestor</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <h1 style="text-transform: uppercase;"> empresa de joyeria</h1>
+    
+
+    <nav aria-label="Menú principal">
+
+  <details>
+
+    <summary>Archivo</summary>
+    <button type="button" data-accion="nuevo">Nuevo</button>
+    <button type="button" data-accion="guardar">Guardar</button>
+
+  </details>
+
+  <details>
+
+    <summary>edicion</summary>
+    <button type="button" data-accion="editar">editar</button>
+    <button type="buton" data-accion="eliminar">eliminar</button>
+  </details>
+
+  <details>
+
+    <summary>Ayuda</summary>
+    <button type="button" data-accion="ayuda">Acerca de</button>
+  </details>
+</nav>
+
+<div class="herramientas" aria-label="Accesos rápidos">
+  <button type="button" data-accion="nuevo">Nuevo</button>
+  <button type="button" data-accion="guardar">Guardar</button>
+  <button type="button" data-accion="editar">Editar</button>
+  <button type="button" data-accion="eliminar">Eliminar</button>
+  <button type="button" data-accion="ayuda">Ayuda</button>
+  <button type="button" id="limpiar">limpiar</button>
+</div>
+<main>
+<form id="producto">
+  <input id="codigo" name="codigo" required>
+  <label for="nombre">Nombre del producto</label>
+  <input id="nombre" name="nombre" required>
+  <label for="precio">Precio</label>
+  <input 
+  id="precio" 
+  name="precio" 
+  type="number"
+  min="1" 
+  required>
+
+  <label for="cantidad">Cantidad</label>
+<input
+    id="cantidad"
+    name="cantidad"
+    type="number"
+    min="0"
+    required>
+  
+
+
+<label for="categoria">Categoría</label>
+<select id="categoria" name="categoria" required>
+  <option value="">Seleccione...</option>
+  <option value="accesorios">Accesorios</option>
+</select>
+
+<fieldset>
+  <legend>Tipo</legend>
+  <label>
+    <input 
+    type="radio" 
+    name="tipo"
+    value="fisico" 
+    required> Físico
+  </label>
+
+  <label>
+    <input type="radio" 
+    name="tipo"
+    value="digital"> 
+    Digital
+  </label>
+</fieldset>
+<label>
+    <input type="checkbox" name="activo"> 
+    Activo
+</label>
+<label for="detalle">Descripción</label>
+<textarea id="detalle" name="detalle"></textarea>
+<button type="submit">guardar </button>
+
+</form>
+
+<h2 style="text-transform: uppercase;">de productos</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Tipo</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody id="registros">
+    </tbody>
+</table>
+
+<p id="estado" roles="status"></p>
+
+</main>
+
+
+<dialog id="confirmacion" aria-labelledby="titulo">
+  <h2 id="titulo">Confirmar acción</h2>
+  <p>¿Desea limpiar el formulario?</p>
+  <form method="dialog">
+    <button value="cancelar">Cancelar</button>
+    <button value="confirmar">Confirmar</button>
+  </form>
+</dialog>
+
+
+    
+</body>
+</html>
+
+
